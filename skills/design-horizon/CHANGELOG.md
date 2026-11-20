@@ -39,7 +39,12 @@
 - Plafond de questions selon la taille : 5 pour une page unique, 12 pour une application ou un site de plusieurs pages ; la relance reste dans le plafond.
 - Preuve « 0 Brief » : n/8 = les 7 lignes de la fiche + les questions.
 
-## 2.3.2 (2026-11-20, étape 5 autonome)
+## 2.3.3 (2026-11-20, apple-design réintégré)
+- apple-design réintégré à la demande de l'auteur : étape 5 « Mouvement et matière » appuyée de nouveau sur le skill apple-design, référence `references/apple-design.md` (ex `mouvement-matiere.md`, renommée), avec sa source et son crédit (conférences WWDC d'Apple), résumé avec nos mots.
+- Six skills obligatoires (ui-ux-pro-max, taste-skill, impeccable, apple-design, filtre-ia, design-critique) : liste et nombre alignés dans le SKILL.md, la ligne de transparence, references/appels.md et le README.
+- La variante 2.3.2 sans apple-design est annulée.
+
+## 2.3.2 (2026-11-20, étape 5 autonome, annulée en 2.3.3)
 - Étape 5 « Mouvement et matière » : appuyée sur une référence interne, `references/mouvement-matiere.md` (mouvement au geste, ressorts, élan, matières, typographie fine, trois réglages d'accessibilité), écrite avec nos mots ; plus aucun skill externe à installer pour cette étape.
 - Cinq skills obligatoires (ui-ux-pro-max, taste-skill, impeccable, filtre-ia, design-critique) : liste et nombre alignés dans le SKILL.md, la ligne de transparence et references/appels.md.
 - references/appels.md : ligne de l'étape 0 (brief) ajoutée.

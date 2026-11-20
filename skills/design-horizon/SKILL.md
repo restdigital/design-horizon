@@ -1,14 +1,14 @@
 ---
 name: design-horizon
-description: Seul point d'entrée pour tout design d'interface qui doit être beau et ne pas faire IA - site web, landing page, application, SaaS, tableau de bord, outil interne, refonte, animation fluide, « ça fait IA », « rends-le plus pro ». Commence par un brief « résultat d'abord » et ses questions (rien n'est construit avant), puis enchaîne dans un ordre fixe refero-design, ui-ux-pro-max, taste-skill, impeccable, mouvement et matière (référence interne), filtre-ia (+ scan anti-vibecode) et design-critique, chacun avec une preuve écrite dans un tableau de preuves, puis publication-sure avant toute mise en ligne. À utiliser dès qu'on crée, refait, anime, améliore ou contrôle une interface, même si aucun skill n'est nommé. Pas pour les écrans d'une app qui a son propre skill de design, ni le jeu Roblox, ni un logo, une bannière ou des slides seuls.
+description: Seul point d'entrée pour tout design d'interface qui doit être beau et ne pas faire IA - site web, landing page, application, SaaS, tableau de bord, outil interne, refonte, animation façon Apple, « ça fait IA », « rends-le plus pro ». Commence par un brief « résultat d'abord » et ses questions (rien n'est construit avant), puis enchaîne dans un ordre fixe refero-design, ui-ux-pro-max, taste-skill, impeccable, apple-design, filtre-ia (+ scan anti-vibecode) et design-critique, chacun avec une preuve écrite dans un tableau de preuves, puis publication-sure avant toute mise en ligne. À utiliser dès qu'on crée, refait, anime, améliore ou contrôle une interface, même si aucun skill n'est nommé. Pas pour les écrans d'une app qui a son propre skill de design, ni le jeu Roblox, ni un logo, une bannière ou des slides seuls.
 ---
 
-# Design Horizon 2.3.2
+# Design Horizon 2.3.3
 
-Un seul nom pour le design d'interface, et la base d'un tableau de bord interne. On décrit d'abord le résultat fini (étape 0), puis la chaîne le construit. Cinq skills sont OBLIGATOIRES et chacun laisse une preuve écrite : ui-ux-pro-max, taste-skill, impeccable, filtre-ia, design-critique. L'essentiel de chacun est dans `references/<nom>.md` ; le skill lui-même est chargé quand il est présent (ses scripts ne sont pas recopiés). L'étape 5 (mouvement et matière) n'appelle aucun skill : elle s'appuie sur la référence interne `references/mouvement-matiere.md`, toujours disponible.
+Un seul nom pour le design d'interface, et la base d'un tableau de bord interne. On décrit d'abord le résultat fini (étape 0), puis la chaîne le construit. Six skills sont OBLIGATOIRES et chacun laisse une preuve écrite : ui-ux-pro-max, taste-skill, impeccable, apple-design, filtre-ia, design-critique. L'essentiel de chacun est dans `references/<nom>.md` ; le skill lui-même est chargé quand il est présent (ses scripts ne sont pas recopiés).
 
 ## Ligne de transparence (toujours, en première ligne)
-Vérifie dans la liste des skills de la session : `ui-ux-pro-max`, `taste-skill:design-taste-frontend`, `impeccable:impeccable`, `filtre-ia` (ou `anthropic-skills:filtre-ia`), `design-critique` (ou `anthropic-skills:design-critique`), plus `refero:refero-design` et `anti-vibecode`.
+Vérifie dans la liste des skills de la session : `ui-ux-pro-max`, `taste-skill:design-taste-frontend`, `impeccable:impeccable`, `apple-design`, `filtre-ia` (ou `anthropic-skills:filtre-ia`), `design-critique` (ou `anthropic-skills:design-critique`), plus `refero:refero-design` et `anti-vibecode`.
 Écris : `Chaîne design : tout est disponible` ou `Chaîne design : absent(s) : <noms> -> appliqué(s) à la main depuis references/`.
 Un skill absent ne dispense jamais de son étape : sa référence suffit pour l'appliquer à la main. Repli détaillé : `references/appels.md`.
 
@@ -48,7 +48,7 @@ Ensuite crée `a_valider/preuves-design-AAAA-MM-JJ.md` dans le projet et écris 
 | 2 Système et règles UX | ui-ux-pro-max | `references/ui-ux-pro-max.md` | Commande lancée, système retenu, ce qui est écarté et pourquoi, priorités 1 à 3 mesurées |
 | 3 Direction | taste-skill | `references/taste-skill.md` | Page : inventaire, direction tirée, phrase de l'idée. Écran d'outil : question de l'écran, visage, élément propre. Puis lint et inspect : 0 FAIL |
 | 4 Code et finition | impeccable (+ frontend-design pour écrire le code) | `references/impeccable.md` | `context` lancé, mode choisi, 9 contrôles du plancher sur le rendu, liste des refus vérifiée |
-| 5 Mouvement et matière | aucun : référence interne | `references/mouvement-matiere.md` | Tableau interaction -> technique -> valeurs -> interruptible -> repli ; typo ; 3 signaux d'accessibilité |
+| 5 Mouvement et matière | apple-design | `references/apple-design.md` | Tableau interaction -> technique -> valeurs -> interruptible -> repli ; typo ; 3 signaux d'accessibilité |
 | 6 Passe anti-IA | filtre-ia (+ scan anti-vibecode) | `references/filtre-ia.md` | Scan `NN/43 -> 0/43`, 8 signes passés un par un, captures avant/après, avis d'un relecteur indépendant |
 | 7 Critique et polissage | design-critique, puis polissage impeccable | `references/design-critique.md` | Test des 5 s, H1 à H10 notées, posture, excise ; tout défaut de gravité 3 ou 4 corrigé puis recapturé |
 | 8 Mise en ligne | publication-sure | son SKILL.md | Seulement si ça part en ligne : son verdict PASSE ; sinon s'arrêter après l'étape 7 et le dire |
@@ -69,10 +69,10 @@ Une étape qui échoue renvoie à l'étape qui a produit le défaut, pas au déb
 | Sujet | Règle |
 |---|---|
 | Sortie de ui-ux-pro-max contre règles maison | ui-ux-pro-max donne les règles UX et les jetons ; son style visuel passe au filtre de taste-skill et filtre-ia (ex. bleu marine et cartes KPI proposés pour un tableau de bord : refusés) |
-| Verre, flou (la référence mouvement et matière l'admet sur un calque flottant, taste-skill et filtre-ia l'interdisent en décor) | Interdit par défaut. Permis seulement sur un élément qui flotte vraiment au-dessus d'un contenu qui défile (feuille, popover), justifié dans la preuve de l'étape 5, avec repli reduced-transparency |
+| Verre, flou (apple-design le recommande, taste-skill et filtre-ia l'interdisent en décor) | Interdit par défaut. Permis seulement sur un élément qui flotte vraiment au-dessus d'un contenu qui défile (feuille, popover), justifié dans la preuve apple-design, avec repli reduced-transparency |
 | Filets fins | Page : aucun (taste-skill). Écran d'outil : 1 px permis selon taste-skill (tableaux, panneaux) |
-| Police | Corps : police système permise (étape 5) ; titres et voix de marque : une police choisie et chargée (taste-skill, impeccable) |
-| Durées | Survol et changements d'état : transitions de 150 à 200 ms (filtre-ia) ; tout ce qui se manipule au geste : ressorts interruptibles (étape 5) |
+| Police | Corps : police système permise (apple-design) ; titres et voix de marque : une police choisie et chargée (taste-skill, impeccable) |
+| Durées | Survol et changements d'état : transitions de 150 à 200 ms (filtre-ia) ; tout ce qui se manipule au geste : ressorts interruptibles (apple-design) |
 | Marque ou charte existante | La charte gagne (impeccable : « le brief gagne ») ; le motif interdit qu'elle impose est gardé et signalé dans la preuve |
 | Retouche contre fiche de direction tirée (taste-skill draw) | La police et la charte en place gardent ; la fiche tirée sert seulement aux choix que la retouche ouvre |
 | Brief (étape 0) et entretien decision-business (refonte, nouveau projet) | L'entretien décide si on le fait ; le brief décrit le résultat. Ses réponses sont reprises dans la fiche, la passe du freelance ne repose que ce qui reste à deviner |

@@ -1,6 +1,6 @@
-# Mouvement et matière dans design-horizon (étape 5)
+# apple-design dans design-horizon (étape 5, mouvement, matière, typographie)
 
-Référence interne de design-horizon, écrite par nous : aucun skill à installer pour cette étape. Elle couvre ce qui bouge, ce qui flotte et la typographie fine.
+Source et crédit : skill apple-design, synthèse des conférences WWDC d'Apple, notamment « Designing Fluid Interfaces » (2018) et « The Details of UI Typography » (2020), traduites pour le web. Pas de licence indiquée par le skill : ce fichier est un résumé écrit avec nos mots, aucun texte d'Apple ni du skill n'est recopié ; les valeurs numériques sont des faits publiés par Apple dans ces conférences. Pour le code d'exemple, installer et charger le skill apple-design.
 
 ## L'idée
 Une interface paraît vivante quand elle répond tout de suite, suit la main sans retard et accepte d'être reprise en plein mouvement. Ce qui se manipule au geste s'anime avec des ressorts, pas avec des durées fixes.
@@ -51,7 +51,7 @@ Une interface paraît vivante quand elle répond tout de suite, suit la main san
 - Simple n'est pas vide : retirer ce qui n'aide pas, garder ce qui guide. Libellés précis (« Enregistrer le devis ») plutôt que génériques (« Valider »).
 - Le plaisir vient en dernier : il naît du reste bien fait, pas d'un effet ajouté.
 
-## Preuve exigée (section « 5 Mouvement et matière » du tableau de preuves)
+## Preuve exigée (section apple-design du tableau de preuves)
 ```
 | Interaction | Technique | Valeurs | Interruptible ? | Repli reduced-motion |
 |---|---|---|---|---|

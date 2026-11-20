@@ -5,7 +5,7 @@
 <p align="center">
   <img alt="Licence MIT" src="https://img.shields.io/badge/licence-MIT-2F5BFF?style=flat-square">
   <img alt="Skill Claude" src="https://img.shields.io/badge/Claude-skill-060A14?style=flat-square">
-  <img alt="Version 2.3.2" src="https://img.shields.io/badge/version-2.3.2-8E9AB2?style=flat-square">
+  <img alt="Version 2.3.3" src="https://img.shields.io/badge/version-2.3.3-8E9AB2?style=flat-square">
 </p>
 
 # design-horizon — Design Horizon
@@ -18,7 +18,7 @@
 | | |
 |---|---|
 | **Le résultat d'abord** | Étape 0 : une fiche décrit la chose finie, puis une liste de questions lève tout ce qu'il faudrait deviner. Rien n'est construit avant. |
-| **Une chaîne fixe** | refero-design, ui-ux-pro-max, taste-skill, impeccable, mouvement et matière (référence interne, rien à installer), filtre-ia (+ scan anti-vibecode), design-critique, puis publication-sure avant la mise en ligne. Cinq skills obligatoires : ui-ux-pro-max, taste-skill, impeccable, filtre-ia, design-critique. |
+| **Une chaîne fixe** | refero-design, ui-ux-pro-max, taste-skill, impeccable, apple-design, filtre-ia (+ scan anti-vibecode), design-critique, puis publication-sure avant la mise en ligne. Six skills obligatoires : ui-ux-pro-max, taste-skill, impeccable, apple-design, filtre-ia, design-critique. |
 | **Une preuve par étape** | Chaque étape remplit sa section d'un tableau de preuves : section vide = étape non faite. |
 | **Transparence** | Première ligne : quels skills de la chaîne sont disponibles ; les absents sont appliqués à la main depuis `references/`. |
 | **Arbitrages écrits** | Quand deux skills se contredisent, la règle de priorité est dans le SKILL.md. |
@@ -44,16 +44,18 @@ cp -r design-horizon/skills/design-horizon ~/.claude/skills/
 - « Refais cette landing page, elle fait trop IA. »
 - « Crée le tableau de bord de mon app. »
 - « Rends les animations de ce panneau plus fluides. »
+- « Anime cette section façon Apple. »
 
 ## ✦ Crédits et licences
 
-Le dossier `references/` contient des **résumés écrits avec nos mots** des skills tiers que la chaîne appelle, plus deux références écrites pour ce skill (brief, mouvement et matière) ; aucun de leurs fichiers n'est copié (vérifié par comparaison de passages). Les skills eux-mêmes restent à installer chez leurs auteurs :
+Le dossier `references/` contient des **résumés écrits avec nos mots** des skills tiers que la chaîne appelle, plus une référence écrite pour ce skill (brief) ; aucun de leurs fichiers n'est copié (vérifié par comparaison de passages). Les skills eux-mêmes restent à installer chez leurs auteurs :
 
 | Skill | Auteur ou source | Licence |
 |---|---|---|
 | impeccable | Paul Bakaus | Apache-2.0 |
 | taste-skill | Leonxlnx | MIT |
 | ui-ux-pro-max | nextlevelbuilder | MIT |
+| apple-design | synthèse des conférences WWDC d'Apple | pas de licence indiquée : résumé en mots propres |
 | design-critique, refero-design | skill Claude et plugin Refero | non redistribués |
 
 ## ✦ Structure
@@ -63,8 +65,8 @@ design-horizon/
 ├── skills/design-horizon/
 │   ├── SKILL.md           la chaîne et ses règles
 │   ├── CHANGELOG.md
-│   └── references/        un fichier par étape (appels, brief, design-critique,
-│                          filtre-ia, impeccable, mouvement-matiere,
+│   └── references/        un fichier par étape (appels, apple-design, brief,
+│                          design-critique, filtre-ia, impeccable,
 │                          taste-skill, ui-ux-pro-max)
 ├── design-horizon.zip
 └── assets/             bannière

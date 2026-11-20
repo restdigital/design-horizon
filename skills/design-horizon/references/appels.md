@@ -9,7 +9,7 @@
 | taste-skill / design-taste-frontend (plugin) | 3 | Toujours : page ou écran d'outil | `references/taste-skill.md` ; sans Node ou Chrome, captures prises autrement et le dire |
 | impeccable (plugin) | 4, 7 | Toujours : `context`, plancher avant chaque modification, polissage | `references/impeccable.md` |
 | frontend-design (plugin) | 4 | Écriture du code de l'interface | Le code suit la direction de l'étape 3 |
-| mouvement et matière (référence interne) | 5 | Toujours : mouvement, matière, typographie | Rien à installer : `references/mouvement-matiere.md` |
+| apple-design | 5 | Toujours : mouvement, matière, typographie | `references/apple-design.md` |
 | filtre-ia (compte Claude) | 6 | Toujours | `references/filtre-ia.md` (contenu complet) |
 | anti-vibecode | 6 | Projet en code : lancer son scanner | Passer la liste de `references/filtre-ia.md` à l'oeil |
 | design-critique (compte Claude) | 7 | Toujours avant de livrer | `references/design-critique.md` |
