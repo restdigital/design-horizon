@@ -13,11 +13,11 @@
 - Essai : scan anti-vibecode sur un site réel : 0/43 trouvés + 6 à l'oeil, vérifiés sur une capture d'accueil.
 
 ## 2.1.0 (2026-11-20, demande de l'utilisateur : « vraiment respectés », base d'un tableau de bord interne)
-- skill de design d'une app dédiée retiré du point d'entrée : renvoi en hors champ.
-- Six skills obligatoires, chacun avec sa référence : references/ui-ux-pro-max.md, taste-skill.md, impeccable.md, apple-design.md, filtre-ia.md (ex anti-ia.md, renommé ; historique, non fourni), design-critique.md. Résumés avec nos mots (licences : impeccable Apache 2.0, taste-skill MIT, autres sans licence écrite) ; scripts appelés, pas recopiés.
+- Skill de design d'une app dédiée retiré du point d'entrée : renvoi en hors champ.
+- Skills obligatoires, chacun avec sa référence : references/ui-ux-pro-max.md, taste-skill.md, impeccable.md, filtre-ia.md (ex anti-ia.md, renommé ; historique, non fourni), design-critique.md. Résumés avec nos mots (licences : impeccable Apache 2.0, taste-skill MIT, autres sans licence écrite) ; scripts appelés, pas recopiés.
 - Chaîne en 8 étapes, une étape par skill obligatoire, chacune remplit sa section du tableau de preuves (a_valider/preuves-design-AAAA-MM-JJ.md) ; section vide = étape non faite.
 - Arbitrages écrits entre skills (verre et flou, filets, police, durées, sortie de ui-ux-pro-max, charte existante).
-- tableau de bord interne = écran d'outil : taste-skill mode écran d'outil, impeccable Operate, ui-ux-pro-max --density 8, posture souveraine.
+- Tableau de bord interne = écran d'outil : taste-skill mode écran d'outil, impeccable Operate, ui-ux-pro-max --density 8, posture souveraine.
 - Essai : `search.py "internal ops dashboard dense" --design-system --density 8` fonctionne ; il propose bleu marine et cartes KPI, refusés par l'arbitrage (preuve que le filtre est utile).
 
 ## 2.2.0 (2026-11-20, corrections après le banc : 5 cas joués, moyenne 7,4)
@@ -28,3 +28,18 @@
 - Arbitrages ajoutés : retouche contre fiche tirée ; action vers l'extérieur ou difficile à défaire = confirmation avant, « Annuler » en plus.
 - Livrer : jeu de captures nommé et identique avant/après, états vide/erreur/chargement et clavier testés au rendu, stratégie mobile en une ligne, bouton flottant qui ne cache rien, COMPTE-RENDU.md, dossier a_valider propre (build et scans dans _travail/).
 - Non testé sur un cas joué (plafond de crédit atteint) : vérifié par relecture contre les 30 défauts du banc (RESULTATS.md, section design-horizon).
+
+## 2.3.0 (2026-11-20, étape 0 « Brief »)
+- Étape 0 « Brief » avant l'étape 1 (cas A seulement, pas la retouche du cas C) : fiche `fiches/brief-design.md`, source unique (chose finie en une phrase, public, « fini » section par section, à inclure, à éviter, ton, test de réussite), sans aucun « comment ».
+- Passe du freelance qui ne peut pas rappeler : tout ce qu'il faudrait deviner, une question par point avec une réponse recommandée, rien construit avant ; réponses recopiées dans la fiche ; utilisateur absent = HYPOTHÈSE, et preview courte si l'HYPOTHÈSE porte sur la chose finie, le public ou « fini ».
+- Le test de réussite devient la ligne `Terminé =` ; section « 0 Brief » dans le tableau de preuves ; détail dans references/brief.md (idée tirée d'un article Codelynx, rien recopié).
+- Essai avant/après sur un cas réel (non fourni) : environ la moitié des corrections demandées après rendu auraient été tranchées par les questions avant tout rendu (ESTIMÉ, relecture statique) ; les corrections de goût restent pour la preview.
+
+## 2.3.1 (2026-11-20, relecture de contrôle)
+- Plafond de questions selon la taille : 5 pour une page unique, 12 pour une application ou un site de plusieurs pages ; la relance reste dans le plafond.
+- Preuve « 0 Brief » : n/8 = les 7 lignes de la fiche + les questions.
+
+## 2.3.2 (2026-11-20, étape 5 autonome)
+- Étape 5 « Mouvement et matière » : appuyée sur une référence interne, `references/mouvement-matiere.md` (mouvement au geste, ressorts, élan, matières, typographie fine, trois réglages d'accessibilité), écrite avec nos mots ; plus aucun skill externe à installer pour cette étape.
+- Cinq skills obligatoires (ui-ux-pro-max, taste-skill, impeccable, filtre-ia, design-critique) : liste et nombre alignés dans le SKILL.md, la ligne de transparence et references/appels.md.
+- references/appels.md : ligne de l'étape 0 (brief) ajoutée.

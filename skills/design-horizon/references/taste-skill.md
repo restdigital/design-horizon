@@ -4,7 +4,7 @@ Source : plugin taste-skill 2.1.5, skill `design-taste-frontend` (licence MIT). 
 
 ## D'abord : page ou écran d'outil ?
 - Page (lue et défilée : landing, vitrine, portfolio) -> « La course d'une page ».
-- Écran d'outil (on y travaille : tableau de bord interne, admin, admin, réglages, boîte de réception) -> « Écran d'outil » ; lire en entier `references/app-screens.md` du skill avant de commencer.
+- Écran d'outil (on y travaille : tableau de bord interne, admin, réglages, boîte de réception) -> « Écran d'outil » ; lire en entier `references/app-screens.md` du skill taste-skill installé (non fourni ici) avant de commencer.
 
 ## La course d'une page
 1. Inventaire du sujet : 8 à 12 choses qui n'appartiennent qu'à ce client (nom et sens, lieu, chiffres, contrainte, matières, rituels, objets imprimés).
