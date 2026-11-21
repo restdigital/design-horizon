@@ -48,3 +48,6 @@
 - Étape 5 « Mouvement et matière » : appuyée sur une référence interne, `references/mouvement-matiere.md` (mouvement au geste, ressorts, élan, matières, typographie fine, trois réglages d'accessibilité), écrite avec nos mots ; plus aucun skill externe à installer pour cette étape.
 - Cinq skills obligatoires (ui-ux-pro-max, taste-skill, impeccable, filtre-ia, design-critique) : liste et nombre alignés dans le SKILL.md, la ligne de transparence et references/appels.md.
 - references/appels.md : ligne de l'étape 0 (brief) ajoutée.
+
+## 2.3.4 (2026-11-21, avant/après)
+- Étape 5 « Livrer » : une capture AVANT et une APRÈS pour chaque modification visible, même écran, même zone ; sans elles, la modification n'est pas terminée.

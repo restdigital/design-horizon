@@ -3,7 +3,7 @@ name: design-horizon
 description: Seul point d'entrée pour tout design d'interface qui doit être beau et ne pas faire IA - site web, landing page, application, SaaS, tableau de bord, outil interne, refonte, animation façon Apple, « ça fait IA », « rends-le plus pro ». Commence par un brief « résultat d'abord » et ses questions (rien n'est construit avant), puis enchaîne dans un ordre fixe refero-design, ui-ux-pro-max, taste-skill, impeccable, apple-design, filtre-ia (+ scan anti-vibecode) et design-critique, chacun avec une preuve écrite dans un tableau de preuves, puis publication-sure avant toute mise en ligne. À utiliser dès qu'on crée, refait, anime, améliore ou contrôle une interface, même si aucun skill n'est nommé. Pas pour les écrans d'une app qui a son propre skill de design, ni le jeu Roblox, ni un logo, une bannière ou des slides seuls.
 ---
 
-# Design Horizon 2.3.3
+# Design Horizon 2.3.4
 
 Un seul nom pour le design d'interface, et la base d'un tableau de bord interne. On décrit d'abord le résultat fini (étape 0), puis la chaîne le construit. Six skills sont OBLIGATOIRES et chacun laisse une preuve écrite : ui-ux-pro-max, taste-skill, impeccable, apple-design, filtre-ia, design-critique. L'essentiel de chacun est dans `references/<nom>.md` ; le skill lui-même est chargé quand il est présent (ses scripts ne sont pas recopiés).
 
@@ -80,6 +80,7 @@ Une étape qui échoue renvoie à l'étape qui a produit le défaut, pas au déb
 
 ## 5. Livrer
 - Captures réelles nommées `avant-390.png`, `apres-390.png`, `avant-1440.png`, `apres-1440.png` (et `-768` si la tablette compte), le même jeu avant et après ; états vide, erreur et chargement provoqués au rendu et capturés ; test clavier (Tab dans l'ordre, focus visible capturé) ; stratégie mobile en une ligne (ex. « lignes en cartes à 390 px, colonne Échéance masquée, action visible ») ; aucun bouton flottant ne cache un contenu à 390 px.
+- Avant/après à CHAQUE modification visible : une capture AVANT et une APRÈS, même écran, même zone ; si l'utilisateur n'est pas devant la machine, les captures partent avec le message. Pas de capture avant/après = modification non terminée.
 - `a_valider/` ne contient que le livrable : tableau de preuves, `COMPTE-RENDU.md` (direction en une phrase, scan avant -> après, ce qui a été retiré et ajouté, captures, ce qui reste ou est PARTIEL) et les captures finales. Build, `node_modules`, scans intermédiaires et essais vont dans `_travail/`.
 - Le contrôleur indépendant, avant toute remontée à l'utilisateur ou mise en ligne : il lit le tableau de preuves en premier.
 - Récap : ressources (section 2, règle 22), puis les questions du brief restées HYPOTHÈSE ou INCONNU (cas A), puis chaîne (étape -> preuve, ou absent et appliqué à la main), scan anti-IA avant/après, ce qui reste.

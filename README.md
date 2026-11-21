@@ -5,7 +5,7 @@
 <p align="center">
   <img alt="Licence MIT" src="https://img.shields.io/badge/licence-MIT-2F5BFF?style=flat-square">
   <img alt="Skill Claude" src="https://img.shields.io/badge/Claude-skill-060A14?style=flat-square">
-  <img alt="Version 2.3.3" src="https://img.shields.io/badge/version-2.3.3-8E9AB2?style=flat-square">
+  <img alt="Version 2.3.4" src="https://img.shields.io/badge/version-2.3.4-8E9AB2?style=flat-square">
 </p>
 
 # design-horizon — Design Horizon
