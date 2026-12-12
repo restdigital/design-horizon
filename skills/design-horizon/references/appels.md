@@ -15,7 +15,7 @@
 | design-critique (compte Claude) | 7 | Toujours avant de livrer | `references/design-critique.md` |
 | better | 7 (cas C) | Améliorer un seul écran : accessibilité, mise en page, textes | Cas C à la main |
 | skill de charte du site | Cas B | Toute page d'un site qui a sa propre charte : elle prime | Le dire ; ne rien changer au style du site |
-| publication-sure | 8 | Le site ou l'app part en ligne | checklist-lancement-web + avant-mise-en-ligne.py à la main |
+| publication-check | 8 | Le site ou l'app part en ligne | checklist-lancement-web + avant-mise-en-ligne.py à la main |
 
 Les écrans d'une app qui a son propre skill de design ne passent pas par design-horizon : ce skill dédié, à part.
 

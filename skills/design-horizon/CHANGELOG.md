@@ -8,7 +8,7 @@
 ## 2.0.0 (2026-11-20, super-skills)
 - Un seul point d'entrée pour tout le design d'interface : 4 cas (chaîne complète, écran d'une app avec son propre skill de design, page d'un site avec sa propre charte, retouche d'un écran) et hors champ écrit (logo, bannière, slides, Roblox).
 - Passe anti-IA : filtre-ia repris en entier dans references/anti-ia.md (historique, non fourni) + scanner anti-vibecode (43 signes) appelé ; references/appels.md = quand charger chaque skill et repli s'il manque.
-- Étape 2 : taste-skill, ui-ux-pro-max et impeccable rattachés ; étape 6 : publication-sure remplace checklist-lancement-web + seo-page-audit.
+- Étape 2 : taste-skill, ui-ux-pro-max et impeccable rattachés ; étape 6 : publication-check remplace checklist-lancement-web + seo-page-audit.
 - Chemin privé remplacé par un chemin depuis la racine de l'AIOS.
 - Essai : scan anti-vibecode sur un site réel : 0/43 trouvés + 6 à l'oeil, vérifiés sur une capture d'accueil.
 

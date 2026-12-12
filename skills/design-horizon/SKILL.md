@@ -1,6 +1,6 @@
 ---
 name: design-horizon
-description: Seul point d'entrée pour tout design d'interface qui doit être beau et ne pas faire IA - site web, landing page, application, SaaS, tableau de bord, outil interne, refonte, animation façon Apple, « ça fait IA », « rends-le plus pro ». Commence par un brief « résultat d'abord » et ses questions (rien n'est construit avant), puis enchaîne dans un ordre fixe refero-design, ui-ux-pro-max, taste-skill, impeccable, apple-design, filtre-ia (+ scan anti-vibecode) et design-critique, chacun avec une preuve écrite dans un tableau de preuves, puis publication-sure avant toute mise en ligne. À utiliser dès qu'on crée, refait, anime, améliore ou contrôle une interface, même si aucun skill n'est nommé. Pas pour les écrans d'une app qui a son propre skill de design, ni le jeu Roblox, ni un logo, une bannière ou des slides seuls.
+description: Seul point d'entrée pour tout design d'interface qui doit être beau et ne pas faire IA - site web, landing page, application, SaaS, tableau de bord, outil interne, refonte, animation façon Apple, « ça fait IA », « rends-le plus pro ». Commence par un brief « résultat d'abord » et ses questions (rien n'est construit avant), puis enchaîne dans un ordre fixe refero-design, ui-ux-pro-max, taste-skill, impeccable, apple-design, filtre-ia (+ scan anti-vibecode) et design-critique, chacun avec une preuve écrite dans un tableau de preuves, puis publication-check avant toute mise en ligne. À utiliser dès qu'on crée, refait, anime, améliore ou contrôle une interface, même si aucun skill n'est nommé. Pas pour les écrans d'une app qui a son propre skill de design, ni le jeu Roblox, ni un logo, une bannière ou des slides seuls.
 ---
 
 # Design Horizon 2.3.4
@@ -51,7 +51,7 @@ Ensuite crée `a_valider/preuves-design-AAAA-MM-JJ.md` dans le projet et écris 
 | 5 Mouvement et matière | apple-design | `references/apple-design.md` | Tableau interaction -> technique -> valeurs -> interruptible -> repli ; typo ; 3 signaux d'accessibilité |
 | 6 Passe anti-IA | filtre-ia (+ scan anti-vibecode) | `references/filtre-ia.md` | Scan `NN/43 -> 0/43`, 8 signes passés un par un, captures avant/après, avis d'un relecteur indépendant |
 | 7 Critique et polissage | design-critique, puis polissage impeccable | `references/design-critique.md` | Test des 5 s, H1 à H10 notées, posture, excise ; tout défaut de gravité 3 ou 4 corrigé puis recapturé |
-| 8 Mise en ligne | publication-sure | son SKILL.md | Seulement si ça part en ligne : son verdict PASSE ; sinon s'arrêter après l'étape 7 et le dire |
+| 8 Mise en ligne | publication-check | son SKILL.md | Seulement si ça part en ligne : son verdict PASSE ; sinon s'arrêter après l'étape 7 et le dire |
 
 Chaque ligne du tableau de preuves porte un statut : FAIT, PARTIEL (raison + ce qui manque) ou NON LANCÉ (raison). Un PARTIEL ne s'écrit jamais « terminé » ; le récap compte les PARTIEL.
 
@@ -91,4 +91,4 @@ Une étape qui échoue renvoie à l'étape qui a produit le défaut, pas au déb
 - Annoncer une vérification non faite (« inspect 0 FAIL » sans l'avoir lancé) : écrire « non lancé, raison ».
 - Recopier une marque, un logo, des textes ou des images d'un autre site.
 - Faux chiffres, faux avis, faux logos clients pour remplir une page.
-- Annoncer « fini » sans captures réelles, ni, pour une mise en ligne, le PASSE de publication-sure.
+- Annoncer « fini » sans captures réelles, ni, pour une mise en ligne, le PASSE de publication-check.

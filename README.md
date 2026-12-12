@@ -18,7 +18,7 @@
 | | |
 |---|---|
 | **Le résultat d'abord** | Étape 0 : une fiche décrit la chose finie, puis une liste de questions lève tout ce qu'il faudrait deviner. Rien n'est construit avant. |
-| **Une chaîne fixe** | refero-design, ui-ux-pro-max, taste-skill, impeccable, apple-design, filtre-ia (+ scan anti-vibecode), design-critique, puis publication-sure avant la mise en ligne. Six skills obligatoires : ui-ux-pro-max, taste-skill, impeccable, apple-design, filtre-ia, design-critique. |
+| **Une chaîne fixe** | refero-design, ui-ux-pro-max, taste-skill, impeccable, apple-design, filtre-ia (+ scan anti-vibecode), design-critique, puis publication-check avant la mise en ligne. Six skills obligatoires : ui-ux-pro-max, taste-skill, impeccable, apple-design, filtre-ia, design-critique. |
 | **Une preuve par étape** | Chaque étape remplit sa section d'un tableau de preuves : section vide = étape non faite. |
 | **Transparence** | Première ligne : quels skills de la chaîne sont disponibles ; les absents sont appliqués à la main depuis `references/`. |
 | **Arbitrages écrits** | Quand deux skills se contredisent, la règle de priorité est dans le SKILL.md. |
@@ -74,7 +74,7 @@ design-horizon/
 
 ## ✦ Voir aussi
 
-[publication-sure](https://github.com/horizonchapter/publication-sure) · [memoire-relais](https://github.com/horizonchapter/memoire-relais) · [pdf-sobre](https://github.com/horizonchapter/pdf-sobre) · [decision-business](https://github.com/horizonchapter/decision-business) · [skill-booster](https://github.com/horizonchapter/skill-booster) · [clearmind](https://github.com/horizonchapter/clearmind)
+[clearmind](https://github.com/horizonchapter/clearmind) · [ecom-advanced](https://github.com/horizonchapter/ecom-advanced) · [design-horizon](https://github.com/horizonchapter/design-horizon) · [publication-check](https://github.com/horizonchapter/publication-check) · [memoire-relais](https://github.com/horizonchapter/memoire-relais)
 
 ## ✦ Licence
 
