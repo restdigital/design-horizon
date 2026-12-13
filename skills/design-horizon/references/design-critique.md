@@ -1,30 +1,30 @@
-# design-critique dans design-horizon (étape 7, critique sur captures réelles)
+# design-critique in design-horizon (step 7, review actual screenshots)
 
-Source : skill design-critique (compte Claude). Pas de licence indiquée : résumé avec nos mots. Le fond est public (10 heuristiques de Nielsen, Laws of UX, Krug « Don't Make Me Think », Cooper « About Face »). Pour les catalogues complets et les modèles de rapport, charger le skill.
+Source — design-critique skill (Claude account). No license is specified, so this is a summary in our own words. The underlying principles are public (Nielsen's 10 heuristics, Laws of UX, Krug's “Don't Make Me Think”, Cooper's “About Face”). Load the skill for the full catalogs and report templates.
 
-## Principe
-On ne juge pas au goût mais à l'efficacité : « est-ce que ça marche pour la personne qui veut finir sa tâche ? ». Chaque remarque cite un principe nommé et donne une correction précise. Doute : écrire « à tester », pas deviner.
+## Principle
+Judge effectiveness by asking whether the person can complete the task. Avoid personal taste judgments. Cite a named principle and give a precise fix for every finding. When uncertain, write « à tester » instead of guessing.
 
-## Déroulé (sur captures 390 px et 1440 px du rendu réel)
-1. Contexte : qui, pour quoi faire, à quel moment du parcours, quelles contraintes.
-2. Test des 5 secondes : de quoi parle l'écran ? quelle action principale ? où cliquer d'abord ? qu'est-ce qui gêne ? Pas de réponse en 5 s = problème de hiérarchie.
-3. Heuristiques de Nielsen, une par une :
-   H1 état du système visible · H2 langage du monde réel · H3 contrôle et sortie (annuler, retour) · H4 cohérence et standards · H5 prévention des erreurs · H6 reconnaître plutôt que se souvenir · H7 souplesse et raccourcis · H8 design épuré (chaque élément mérite sa place) · H9 erreurs compréhensibles et réparables · H10 aide au bon endroit.
-   Gravité : 0 pas un problème · 1 cosmétique · 2 mineur · 3 majeur (à corriger avant livraison) · 4 catastrophe (bloque la tâche).
-4. Lois UX à vérifier : proximité, similarité, région commune, hiérarchie visuelle ; Hick (plus de 5-7 choix sans filtre), Miller (listes de plus de 7 sans groupes) ; Fitts (cibles petites ou loin), Doherty (retour visible en moins de 400 ms), Postel (saisie tolérante), Tesler (le système fait le travail) ; Von Restorff (l'important ressort, pas tout à la fois) ; Jakob (marche comme les sites connus).
-5. Posture du produit : souveraine (des heures, attention pleine : dense, couleurs calmes, raccourcis, clavier d'abord ; c'est un tableau de bord interne), transitoire (quelques secondes : évident, rapide), en arrière-plan (pas d'interface sauf problème).
-6. Excise (travail inutile) : navigation, modales, effort mental, mémoire. Compter les interactions de la tâche principale et celles qui la font vraiment avancer : l'écart est l'excise.
-7. Temps de réponse : moins de 100 ms instantané · 100 ms-1 s petit indicateur · 1-10 s barre ou squelette · plus de 10 s tâche de fond + notification.
-8. Architecture de l'information : rangée selon la tête de l'utilisateur, pas selon le code ; libellés précis et constants ; on sait où on est.
-9. Textes : utiles, clairs, responsables ; un message d'erreur dit quoi, pourquoi, comment réparer.
-10. Test de Krug : on trouve en balayant, on choisit juste du premier coup, c'est évident sans réfléchir, on sait où on est, le design respecte l'utilisateur.
-11. Synthèse : défauts classés par gravité, les plus graves d'abord.
+## Procedure (use screenshots of the actual interface at 390 px and 1440 px)
+1. Establish who is using the screen, their goal, where they are in the journey and what constraints apply.
+2. Run the 5-second test. What is the screen about? What is the main action? Where should someone click first? What gets in the way? If the answers are unclear after 5 s, the hierarchy needs work.
+3. Review each Nielsen heuristic individually.
+   H1 visible system status · H2 familiar real-world language · H3 control and exits (undo, back) · H4 consistency and standards · H5 error prevention · H6 recognition over recall · H7 flexibility and shortcuts · H8 minimalist design (each element earns its place) · H9 understandable, recoverable errors · H10 help where needed.
+   Severity scale — 0 no issue · 1 cosmetic · 2 minor · 3 major (fix before delivery) · 4 catastrophic (blocks the task).
+4. Check proximity, similarity, common region and visual hierarchy. Apply Hick (more than 5-7 unfiltered choices), Miller (ungrouped lists longer than 7), Fitts (small or distant targets), Doherty (visible feedback in under 400 ms), Postel (forgiving input), Tesler (the system handles the work), Von Restorff (only important items stand out) and Jakob (behavior matches familiar sites).
+5. Identify product posture. Sovereign tools occupy hours of full attention and need dense layouts, calm colors, shortcuts and keyboard-first operation (an internal dashboard). Transient tools occupy seconds and must be obvious and fast. Background tools need no interface unless something goes wrong.
+6. Measure excise (unnecessary work), including navigation, modals, mental effort and memory demands. Count interactions in the main task and subtract those that actually advance it. The difference is excise.
+7. Match feedback to response time. Under 100 ms feels instant. For 100 ms-1 s show a small indicator, for 1-10 s a progress bar or skeleton, and above 10 s a background task with notification.
+8. Organize information around the user's mental model, independently of code structure. Use precise, consistent labels and make the current location clear.
+9. Write useful, clear, responsible copy. Error messages explain what happened, why and how to fix it.
+10. Apply Krug's test. Users can find things by scanning, choose correctly on their first attempt, understand what to do without deliberation and tell where they are. The design respects them.
+11. Rank findings by severity, most severe first.
 
-## Formule d'une remarque
+## Finding format
 « [Ce qui ne va pas] + [principe violé] + [pourquoi ça gêne l'utilisateur] + [correction précise] ».
-Ex. : « 12 entrées de menu au premier niveau (Hick) : on cherche trop longtemps. Correction : 5 groupes, le détail au clic. »
+Example — « 12 entrées de menu au premier niveau (Hick) : on cherche trop longtemps. Correction : 5 groupes, le détail au clic. »
 
-## Preuve exigée (section design-critique du tableau de preuves)
+## Required evidence (design-critique section of the evidence table)
 ```
 Contexte : <qui / tâche / moment / contraintes>
 Test des 5 s : sujet <...> · action principale <...> · premier clic <...> · gêne <...>
@@ -35,4 +35,3 @@ Posture : <souveraine|transitoire|arrière-plan> et conforme oui/non
 Excise : tâche principale <n> interactions dont <m> utiles
 Règle : tout défaut de gravité 3 ou 4 est corrigé PUIS recapturé avant de livrer.
 ```
-

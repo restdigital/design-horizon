@@ -1,9 +1,9 @@
-# Étape 0 : le brief « résultat d'abord » (cas A seulement)
+# Step 0, the outcome-first brief (case A only)
 
-But : que l'agent ne devine plus. Chaque point deviné coûte un tour de corrections après le rendu. Le brief décrit le résultat fini ; il ne dit jamais comment le faire.
+The goal is to eliminate guesswork. Every guess costs a revision after rendering. Describe the finished result and leave implementation out of the brief.
 
-## 1. La fiche (dans le projet : `fiches/brief-design.md`, source unique)
-Une page au plus. Chaque ligne est remplie, ou porte HYPOTHÈSE, ou INCONNU.
+## 1. Worksheet (single source of truth in the project at `fiches/brief-design.md`)
+Keep it to one page. Complete each line or mark it HYPOTHÈSE or INCONNU.
 
 ```
 # Brief : <nom>
@@ -25,26 +25,26 @@ Test de réussite : <un test concret qu'un autre agent peut vérifier, ex. « sa
 | 1 | ... | ... | ... | RÉPONDU / HYPOTHÈSE / INCONNU |
 ```
 
-Le « comment » n'y entre pas : ni techno, ni étapes, ni ordre des fichiers, ni « commence par ». Une phrase de l'utilisateur qui en parle (« utilise Electron ») est gardée seulement si c'est un besoin réel (« application installée sur le PC, pas une page web ») ; le choix de l'outil reste à l'étape 4.
+Exclude implementation details such as technology, steps, file order and instructions to “start with” something. When the user mentions implementation (« utilise Electron »), retain only the underlying requirement if genuine (« application installée sur le PC, pas une page web »). Choose tools in step 4.
 
-Déjà écrit ailleurs (cadrage, fiche de decision-business, retours.md du projet) : le reprendre dans la fiche avec sa source, ne pas reposer la question.
+If the information already appears in scoping notes, the decision-business record or the project's retours.md, copy it into the worksheet with its source. Do not ask again.
 
-## 2. La passe du freelance qui ne peut pas rappeler
-Relire la fiche comme un prestataire qui doit livrer sans jamais pouvoir reposer de question. Sans rien construire (ni maquette, ni code) :
-1. Lister tout ce qu'il faudrait deviner, du plus coûteux au moins coûteux à rattraper (le genre de produit et l'écran d'arrivée d'abord, les détails de couleur en dernier).
-2. Une question par point, courte, avec 2 ou 3 réponses possibles dont une marquée « (Recommandé) », comme decision-business en mode démarrage. Ne poser que ce qui reste vraiment à deviner. Plafond selon la taille : 5 questions pour une page unique, 12 pour une application ou un site de plusieurs pages ; au-delà, garder les plus coûteuses.
-3. Utilisateur présent : envoyer les questions en une seule liste numérotée ; il répond dans l'ordre qu'il veut. Chaque réponse est recopiée dans la fiche (colonne Réponse ET la ligne de la fiche qu'elle change), jamais seulement dans le chat.
-4. Utilisateur absent (nuit, routine, autre agent) : la réponse recommandée est écrite avec le statut HYPOTHÈSE. Une HYPOTHÈSE sur la chose finie, le public ou « fini » oblige une preview courte avant le gros du travail (un exemple montre un genre, pas un modèle). Les questions restent dans le récap, juste après les ressources (règle 22), pour qu'il les tranche plus tard.
-5. Relancer la passe une fois sur la fiche complétée : s'il reste un point à deviner, une question de plus, dans le même plafond ; sinon on passe à l'étape 1.
+## 2. Review as a freelancer who cannot call back
+Read the worksheet as a contractor who must deliver without asking follow-up questions. Do this before creating any mockups or code.
+1. List every point that would require guessing, from most to least costly to correct (product type and initial screen first, color details last).
+2. Ask one short question per unresolved point. Offer 2 or 3 answers and mark one « (Recommandé) », following decision-business startup mode. Ask only what still requires guessing. Limit questions to 5 for a single page or 12 for an application or multipage site. Prioritize the costliest uncertainties if over the limit.
+3. When the user is present, send one numbered list of questions and allow answers in any order. Record each answer in BOTH the Réponse column and the affected worksheet line. Never leave answers only in chat.
+4. When the user is absent (overnight, scheduled run, another agent), record the recommendation as HYPOTHÈSE. An assumption about the finished product, audience or definition of « fini » requires a short preview before substantial work (examples indicate a genre and must never be copied). Keep the questions in the recap immediately after the resources (rule 22) for later decisions.
+5. Review the completed worksheet once more. If anything still requires guessing, ask one more question within the same cap. Otherwise proceed to step 1.
 
-Ce qui se voit seulement sur un rendu (nuance de vert, police trop fine, logo) ne se règle pas par question : c'est le rôle de la preview et des étapes 3 à 7. La passe sert au fond : quoi, pour qui, quoi dedans, quoi dehors, comment on juge.
+Use the preview and steps 3 to 7 to resolve details visible only in a rendering (shade of green, excessively thin type, logo). This review establishes the outcome, audience, inclusions, exclusions and evaluation criteria.
 
-## 3. Lien avec la suite
-- Le « Test de réussite » devient la ligne `Terminé =` du tableau de preuves (en plus des largeurs et scores).
-- « À éviter absolument » est relu à l'étape 6 (passe anti-IA) et à l'étape 7 (critique).
-- Une nouvelle demande de l'utilisateur en cours de route met d'abord la fiche à jour (date « Mis à jour »), puis le travail.
+## 3. How the brief informs later steps
+- Use « Test de réussite » for the `Terminé =` line in the evidence table alongside widths and scores.
+- Reread « À éviter absolument » in step 6 (AI pattern check) and step 7 (critique).
+- When the user makes a new request during the work, update the worksheet first, including its « Mis à jour » date, then adjust the work.
 
-## 4. Preuve à écrire (section « 0 Brief » du tableau de preuves)
+## 4. Evidence to record (« 0 Brief » section of the evidence table)
 ```
 0 Brief : FAIT | PARTIEL | NON LANCÉ
 Fiche : <chemin de fiches/brief-design.md>
@@ -53,4 +53,4 @@ Questions posées : n · répondues : n · HYPOTHÈSE : n · INCONNU : n
 « Comment » retiré de la fiche : <lignes retirées, ou « aucun »>
 Preview courte exigée : oui (HYPOTHÈSE sur <ligne>) | non
 ```
-FAIT = 8 lignes remplies et aucune question sans statut. PARTIEL = une ligne INCONNU (dire laquelle).
+FAIT requires 8 completed lines and a status for every question. Use PARTIEL if a line is INCONNU and identify that line.

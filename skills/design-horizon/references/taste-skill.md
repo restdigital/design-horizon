@@ -1,44 +1,44 @@
-# taste-skill dans design-horizon (étape 3, direction artistique et règles maison)
+# taste-skill in design-horizon (step 3, art direction and house rules)
 
-Source : plugin taste-skill 2.1.5, skill `design-taste-frontend` (licence MIT). Résumé avec nos mots ; les chiffres viennent de l'étude du skill (247 sites de galerie, 23 écrans de produits réels). Les scripts (`draw.mjs`, `lint.mjs`, `inspect.mjs`) restent dans le skill : on les lance. Node 22+ et Chrome ou Edge requis.
+Source — taste-skill plugin 2.1.5, `design-taste-frontend` skill (MIT license). This summary uses our own words. Figures come from the skill's study of 247 gallery sites and 23 real product screens. Run the scripts (`draw.mjs`, `lint.mjs`, `inspect.mjs`) from the skill. Requires Node 22+ and Chrome or Edge.
 
-## D'abord : page ou écran d'outil ?
-- Page (lue et défilée : landing, vitrine, portfolio) -> « La course d'une page ».
-- Écran d'outil (on y travaille : tableau de bord interne, admin, réglages, boîte de réception) -> « Écran d'outil » ; lire en entier `references/app-screens.md` du skill taste-skill installé (non fourni ici) avant de commencer.
+## First determine whether this is a page or a tool screen
+- For a page people read and scroll through (landing page, marketing site, portfolio), follow “Page workflow”.
+- For a screen people work in (internal dashboard, admin, settings, inbox), follow “Tool screen”. Before starting, read the entire `references/app-screens.md` file in the installed taste-skill package (not included here).
 
-## La course d'une page
-1. Inventaire du sujet : 8 à 12 choses qui n'appartiennent qu'à ce client (nom et sens, lieu, chiffres, contrainte, matières, rituels, objets imprimés).
-2. L'argument : une ligne « affirmation + preuve » par section ; une section sans affirmation est supprimée.
-3. Tirer 3 directions : `node <skill>/scripts/draw.mjs --sector <secteur> --brief "<une ligne>" --sections <rôles> --options 3`, en choisir une pour une raison écrite, puis `--direction <id>`. Marque existante : `--keep palette,type`. La feuille tirée s'adopte, on ne la mélange pas avec sa mise en page habituelle.
-4. L'idée : « Sur cette page, [chose du sujet] devient [procédé de la direction]. » Test du concurrent : si la phrase marche aussi pour le concurrent, ce n'est pas une idée. Plus UNE chose vivante (le visiteur fait quelque chose avec le vrai contenu, marche au pouce, repli sans script).
-5. Les mots avant le code : titre de 2 lignes maximum à toutes les largeurs (environ 32 caractères), une phrase d'appui juste dessous, une action principale nommée ; tout le contenu réel ; aucune preuve inventée (clients, avis, presse, logos, statistiques).
-6. Construire sans mouvement : jetons, héros, sections (deux voisines n'ont jamais la même mise en page), images (au moins 4 vraies images), marges égales, aucun vide de plus d'une demi-hauteur d'écran.
-7. Porte : `node <skill>/scripts/lint.mjs <sources>` puis `node <skill>/scripts/inspect.mjs <url ou index.html>` (1440, 768, 390 px). 0 FAIL ; chaque WARN défendable en une phrase. Sur le build de production, pas le serveur de dev.
-8. Regarder : ouvrir chaque capture, critique écrite, corriger les 3 plus gros problèmes, 3 tours maximum.
-9. Mouvement : 8 éléments animés au minimum, entrée échelonnée de 60-90 ms, montée de 16-32 px avec opacité, transform et opacity seulement, repli reduced-motion.
+## Page workflow
+1. Inventory 8 to 12 details unique to this client (name and meaning, location, figures, constraints, materials, rituals, printed objects).
+2. Write one “claim + evidence” line per section. Omit sections without a claim.
+3. Generate 3 directions with `node <skill>/scripts/draw.mjs --sector <secteur> --brief "<une ligne>" --sections <rôles> --options 3`. Choose one, document why and use `--direction <id>`. For established brands, use `--keep palette,type`. Adopt the selected sheet in full without mixing in your usual layout.
+4. Define the concept with « Sur cette page, [chose du sujet] devient [procédé de la direction]. » If the same sentence fits a competitor, the idea fails. Add ONE interaction with real content that visitors can use with a thumb and provide a fallback without scripts.
+5. Write copy before code. Keep the headline to 2 lines at every width (about 32 characters), with one supporting sentence immediately below and a named primary action. Use real content throughout. Never fabricate evidence (customers, reviews, press, logos, statistics).
+6. Build without motion. Include tokens, a hero, sections whose layouts differ from their neighbors, at least 4 real images and equal margins. Leave no gap taller than half the viewport.
+7. Run `node <skill>/scripts/lint.mjs <sources>` then `node <skill>/scripts/inspect.mjs <url ou index.html>` (1440, 768, 390 px). Require 0 FAIL and a one-sentence justification for each WARN. Test the production build, never the development server.
+8. Open every screenshot, write a critique and fix the 3 biggest issues. Limit this to 3 rounds.
+9. Animate at least 8 elements. Stagger entrances by 60-90 ms and move elements up 16-32 px while fading in. Use only transform and opacity. Provide a reduced-motion fallback.
 
-## Règles maison des pages (vérifiées par inspect.mjs)
-Titre de 2 lignes maximum · un `h1` clair au premier écran et un titre par section · marges extérieures égales · pas de sur-titre ni de pastille au-dessus d'un titre · pas de monospace hors code · pas de numérotation 01/02/03 · pas de filets fins ni de boîtes de 1 px · pas de dégradés · pas d'ombre au repos ni de halo · pas de violet, indigo ni crème + terre cuite · pas de petites capitales espacées · pas de cartes à icône · pas de verre ni de navigation en pilule flottante · pas d'emoji ni de formes décoratives · pas de mot stylé dans un titre · 2 polices maximum.
+## House rules for pages (checked by inspect.mjs)
+Limit headings to 2 lines. Use one clear `h1` in the first viewport, a heading per section and equal outer margins. Avoid eyebrows and badges above headings, monospace outside code, 01/02/03 numbering, thin rules and 1 px boxes, gradients, resting shadows, glows, purple, indigo, cream paired with terracotta, letter-spaced small caps, icon cards, glass, floating pill navigation, emoji, decorative shapes and individually styled words in headings. Use at most 2 fonts.
 
-Lois chiffrées : titres d'affichage approche -0,02 à -0,05em, interligne 0,85-1,05 ; texte 16-20 px, interligne 1,45-1,6, 45-75 caractères ; 5 tailles maximum ; aligné à gauche ; marges 16-32 px ; 120-240 px entre sections ; un fond, une encre, un accent ; boutons carrés ou ronds complets (le rayon « doux » de 9-16 px est le défaut des sites faibles).
+Measurements — display heading tracking -0,02 to -0,05em and line height 0,85-1,05. Body text 16-20 px, line height 1,45-1,6 and 45-75 characters per line. Use at most 5 sizes, left alignment, 16-32 px margins and 120-240 px between sections. Choose one background, one ink and one accent. Buttons should be square-cornered or fully rounded (soft radii of 9-16 px are a common weakness).
 
-## Écran d'outil (le cas d'un tableau de bord interne)
-- La couleur va sur les données, pas sur le décor : environ 3 % de pixels colorés, 5 % maximum.
-- Une seule question par écran, répondue par le plus gros bloc ; à 1440x900, chaque bloc demandé montre son titre et ses premières lignes ; la tâche la plus fréquente à un clic.
-- Le produit a un visage : sa marque et son nom en haut du menu, une police choisie et vraiment chargée, une teinte sur la donnée principale, UN élément que seul ce produit a (à nommer dans les notes).
-- KPI = texte, pas tuiles : libellé au-dessus, valeur 24-30 px en graisse 400-600, jamais 48 px ; pas d'icône dans un rond, pas de sparkline ; écart en mots avec sa période, gris pour zéro.
-- Titre d'écran : un nom à 24 px graisse 600 ; pas de « Bon retour » ni de bandeau d'accueil.
-- Surfaces plates : bordure 1 px (environ 1,1-1,3:1 contre le fond) OU un palier de ton, jamais les deux ; ombre seulement sur ce qui flotte (menu, popover, dialogue).
-- Tableaux : filets de 1 px, pas de zèbre ni de bande d'en-tête ; en-têtes 12 px gris en casse de phrase ; chiffres tabulaires alignés à droite.
-- Pastilles 16-24 px, teinte pâle et texte foncé de la même teinte, seulement dans les lignes.
-- Icônes 14-20 px, contour, une seule famille, grises.
-- Libellés 12-14 px, rien sous 11 px.
-- Graphiques : une teinte par graphique, 4 teintes maximum par écran ; 3-5 lignes de grille légères ; pas de légende pour une seule série ; ligne droite de 2 px sans remplissage.
-- Menu latéral sur le fond de page (pas de menu sombre sur écran clair, pas de thème bleu marine) ; élément actif en pilule grise neutre ; bouton principal presque noir.
-- États honnêtes : zéro affiché 0, valeur absente = tiret gris, section vide qui garde son cadre ; jamais Lorem, Acme, John Doe ni chiffres ronds de vanité ; totaux calculés depuis les lignes.
-- Commandes : `node <skill>/scripts/draw.mjs --app --kind <type> --brief "<produit>"` puis `node <skill>/scripts/inspect.mjs --app <url>`.
+## Tool screen (an internal dashboard)
+- Reserve color for data. Aim for about 3 % colored pixels, with a maximum of 5 %.
+- Answer one question per screen in the largest block. At 1440x900 every requested block must show its title and first lines. Make the most frequent task accessible in one click.
+- Give the product a recognizable identity. Put its brand and name at the top of the menu, load a deliberately chosen typeface, tint the primary data and name ONE unique product element in the notes.
+- Present KPIs as text without tiles. Put the label above the value, set the value at 24-30 px and weight 400-600, never 48 px. Avoid circled icons and sparklines. Describe the change and its period in words and use gray for zero.
+- Use a noun for the screen title at 24 px and weight 600. Avoid « Bon retour » and welcome banners.
+- Keep surfaces flat. Choose either a 1 px border (about 1,1-1,3:1 against the background) OR a tonal step. Never combine both. Reserve shadows for floating elements (menus, popovers, dialogs).
+- Use 1 px table rules without zebra stripes or header bands. Set gray sentence-case headers at 12 px and right-align tabular digits.
+- Use 16-24 px badges only within rows, with a pale tint and dark text of the same hue.
+- Use gray outline icons at 14-20 px from one family.
+- Set labels at 12-14 px and keep everything at or above 11 px.
+- Use one hue per chart and at most 4 hues per screen. Include 3-5 light gridlines, omit legends for single series and use a straight 2 px line without fill.
+- Match the sidebar to the page background. Avoid a dark sidebar on light screens and navy themes. Use a neutral gray pill for the active item and an almost-black primary button.
+- Represent states honestly. Show zero as 0, missing values as gray dashes and empty sections with their frames intact. Never use Lorem, Acme, John Doe or round vanity figures. Calculate totals from rows.
+- Run `node <skill>/scripts/draw.mjs --app --kind <type> --brief "<produit>"` then `node <skill>/scripts/inspect.mjs --app <url>`.
 
-## Preuve exigée (section taste-skill du tableau de preuves)
+## Required evidence (taste-skill section of the evidence table)
 ```
 Type : page | écran d'outil
 Page : inventaire (8-12 éléments) · direction tirée <nom, graine> et pourquoi · phrase de l'idée + test du concurrent · chose vivante
@@ -47,4 +47,3 @@ lint.mjs : <n> problèmes -> 0 · inspect.mjs : <n> FAIL -> 0 FAIL à 1440/768/3
 (Node ou Chrome absent : le dire, captures prises autrement)
 Critique du dernier tour : score et 3 défauts restants
 ```
-
