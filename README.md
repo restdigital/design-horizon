@@ -1,11 +1,15 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Design Horizon" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg">
+    <img src="assets/logo-dark.svg" width="240" alt="Design Horizon">
+  </picture>
 </p>
 
 <p align="center">
-  <img alt="Licence MIT" src="https://img.shields.io/badge/licence-MIT-2F5BFF?style=flat-square">
-  <img alt="Skill Claude" src="https://img.shields.io/badge/Claude-skill-060A14?style=flat-square">
-  <img alt="Version 2.3.4" src="https://img.shields.io/badge/version-2.3.4-8E9AB2?style=flat-square">
+  <img alt="Licence MIT" src="https://img.shields.io/badge/licence-MIT-ffffff?style=flat-square&labelColor=151515">
+  <img alt="Skill Claude" src="https://img.shields.io/badge/Claude-skill-ffffff?style=flat-square&labelColor=151515">
+  <img alt="Version 2.3.4" src="https://img.shields.io/badge/version-2.3.4-ffffff?style=flat-square&labelColor=151515">
 </p>
 
 # design-horizon — Design Horizon
