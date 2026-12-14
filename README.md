@@ -28,7 +28,7 @@
 **Télécharger** : bouton vert **Code → Download ZIP**, ou :
 
 ```bash
-git clone https://github.com/restdot/design-horizon.git
+git clone https://github.com/restdigital/design-horizon.git
 ```
 
 **Claude Code** (pour tous tes projets) :
@@ -74,7 +74,7 @@ design-horizon/
 
 ## ✦ Voir aussi
 
-[clearmind](https://github.com/restdot/clearmind) · [ecom-advanced](https://github.com/restdot/ecom-advanced) · [design-horizon](https://github.com/restdot/design-horizon) · [publication-check](https://github.com/restdot/publication-check) · [memoire-relais](https://github.com/restdot/memoire-relais)
+[clearmind](https://github.com/restdigital/clearmind) · [ecom-advanced](https://github.com/restdigital/ecom-advanced) · [design-horizon](https://github.com/restdigital/design-horizon) · [publication-check](https://github.com/restdigital/publication-check) · [memoire-relais](https://github.com/restdigital/memoire-relais)
 
 ## ✦ Licence
 
